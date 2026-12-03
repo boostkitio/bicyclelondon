@@ -14,7 +14,7 @@
   "dependencies": {
     "@gsap/react": "^2.1.2",
     "@mux/mux-player-react": "^3.14.1",
-    "@portabletext/react": "^6.2.0",
+    "@portabletext/react": "^8.0.2",
     "@sanity/image-url": "^2.2.0",
     "@sanity/vision": "^6.27.0",
     "@sentry/nextjs": "^10.78.0",
@@ -27,7 +27,7 @@
     "react-dom": "19.3.1",
     "resend": "^6.14.0",
     "sanity": "^6.27.0",
-    "sanity-plugin-mux-input": "^4.1.9",
+    "sanity-plugin-mux-input": "^6.0.0",
     "styled-components": "^6.7.0",
     "zod": "^4.4.3"
   },
